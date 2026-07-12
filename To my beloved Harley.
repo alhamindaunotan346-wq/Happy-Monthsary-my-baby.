@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+‎<html lang="en">
+‎<head>
+‎<meta charset="UTF-8">
+‎<meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎<title>Happy Monthsary ❤️</title>
+‎
+‎<style>
+‎body{
+‎    background:#000;
+‎    color:#00ff66;
+‎    font-family:Consolas, monospace;
+‎    display:flex;
+‎    justify-content:center;
+‎    align-items:center;
+‎    height:100vh;
+‎    margin:0;
+‎}
+‎
+‎.box{
+‎    width:90%;
+‎    max-width:700px;
+‎    border:2px solid #00ff66;
+‎    padding:20px;
+‎    box-shadow:0 0 20px #00ff66;
+‎}
+‎
+‎#text{
+‎    white-space:pre-wrap;
+‎    font-size:18px;
+‎}
+‎</style>
+‎</head>
+‎
+‎<body>
+‎
+‎<div class="box">
+‎<h2>> Loading Love Program...</h2>
+‎<p id="text"></p>
+‎</div>
+‎
+‎<script>
+‎const message = `Initializing...
+‎Loading Memories... ██████████ 100%
+‎
+‎My babyyy.
+‎
+‎Happy 1st Monthsary. ❤️
+‎
+‎I've been thinking about what to write for you, and honestly, no matter how many words I use, they'll never be enough to express how much you mean to me. But I still want to try, because you deserve to know what's in my heart.
+‎
+‎It's amazing how one simple question—"Will you be my boyfriend?"—changed my life completely. I still remember that day so clearly. I said "yes" without even thinking because my heart already knew the answer. At first, I couldn't believe you were serious. I thought you were joking, but when I realized you meant every word, I became the happiest person alive. June 13 will always be one of the most special days of my life.
+‎
+‎Thank you for coming into my life and making it brighter in ways you probably don't even realize. The way you care for me, the way you make me laugh, your random compliments, our late-night conversations, and even our simple moments together have become my favorite memories. With you, I found a kind of peace and happiness I never knew I needed.
+‎
+‎I want you to know that you are never replaceable. No matter what happens, I will always choose you. Why would I look for someone else when I already have the person who makes my heart feel at home? You're one of the greatest blessings I've ever received, and I never want to take that for granted.
+‎
+‎I know our journey won't always be easy. There will be days when we misunderstand each other or face challenges that seem difficult. But I hope we'll always choose to communicate, to understand one another, and to stay instead of walking away. I don't want a love that disappears when life gets hard—I want a love that grows stronger because we face everything together.
+‎
+‎If I had the chance to choose again, I would still choose you. Again and again, without hesitation. You are my favorite person, my safe place, and the one I want beside me through every chapter of my life.
+‎
+‎Thank you for giving me the happiest first month I could ever ask for. This is only the beginning, and I hope we'll celebrate many more monthsaries and anniversaries together.
+‎
+‎I promise to stand by your side, support you, respect you, and love you with all my heart through every high and every low. No matter where life takes us, my heart will continue choosing you every single day.
+‎
+‎Happy 1st Monthsary, babyyy. ❤️
+‎
+‎I love you more than words could ever explain. Today, tomorrow, and for as long as you'll let me love you.
+‎
+‎let i = 0;
+‎const speed = 40;
+‎
+‎function typeWriter(){
+‎    if(i < message.length){
+‎        document.getElementById("text").innerHTML += message.charAt(i);
+‎        i++;
+‎        setTimeout(typeWriter, speed);
+‎    }
+‎}
+‎typeWriter();
+‎</script>
+‎
+‎</body>
+‎</html>
